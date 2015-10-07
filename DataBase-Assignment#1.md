@@ -39,7 +39,7 @@ The relational model relies on normalizing data within rows and columns in table
 ### 5 Flat File Based Database Management Systems.
 Flat File based database management systems are probably the simplest of them all. These are sometimes called Flat models. These come in human readable text formats as well as in binary formats. 
 
-
+## Architectures of Databases.
 Many types are founded but all of these database depends upon 2 types of architectures.
 ### Centralized Databases.
 In this architecture of database data is located at a single computer for example personal databases,client server databases etc
