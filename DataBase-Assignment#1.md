@@ -5,10 +5,10 @@ Assignment for DATABASE
 3)what is Database??
 4)Name of any 5 type of Database?
 5)Advantages and Disadvantages of Database....???
-#1 What is Data??
+#1) What is Data??
 ## Data
 Data is the collection of facts and figures related to any object (animal,organization,employee ) or entity that can be gathered and processed to form a meaningful information (processed data is known as information.
-#2 Types of Data?
+#2) Types of Data?
 ## Types of Data.
  Data may be in the form of text,number,images,alphanumeric etc etc.
 ###i Numeric Data .
@@ -21,10 +21,10 @@ Data in the form of number and alphabets.
 Data in the form of images.
 ###v Video Data.
 Data in the form of moving Images and audio.
-# 3 what is Database  ??
+# 3) what is Database  ??
 ## Database.
 It is the collection of related data that is stored in efficient (better way to access) and compact (compressed) manners.
-# 4 Name any 5 kinds of Database??
+# 4) Name any 5 kinds of Database??
 ##Types of Database.
 
 ### 1 Object-oriented Database Management Systems.
@@ -45,7 +45,7 @@ Many types are founded but all of these database depends upon 2 types of archite
 In this architecture of database data is located at a single computer for example personal databases,client server databases etc
 ### Distributed Databases. 
 In this architecture of database data is a single logical database but spread widely physically across multiple computer (between different countries or cities or towns etc etc).
-# 5 Advantage and Disadvantages of Database??
+# 5) Advantage and Disadvantages of Database??
 ## Advantages.
 1 Controlled Redundancy of Data.
 
