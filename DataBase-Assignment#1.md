@@ -26,5 +26,17 @@ Data in the form of moving Images and audio.
 # 3
 what is Database  ??
 # Database.
-It is the collection of related data that is stored in efficient and compact (compressed) manners
-
+It is the collection of related data that is stored in efficient (better way to access) and compact (compressed) manners.
+# 4
+Name any 5 kinds of Database??
+#Types of Database.
+## 1 Object-oriented Database Management Systems.
+Object-oriented database management systems borrow from the model of the Object-oriented programming paradigm. In this database model, the Object and its data or attributes are seen as one ad accessed through pointers rather than stored in relational table models.
+Hierarchical Database Management Systems.
+## 2 Hierarchical database management systems operates on the parent child tree-like model. These normally have a 1:N relationship and are good for storing data with items describing attributes
+## 3 Network Database Management Systems
+A Network database management system uses a data model similar to Hierarchical database management systems The major difference here is that the tree structure in the Network models can have a many parent to many child relational model. 
+## 4 Relational Database Management Systems.
+The relational model relies on normalizing data within rows and columns in tables. The data can be related to other data in the same table or other tables which has to be correctly managed by joining one or more table.
+## 5 Flat File Based Database Management Systems.
+Flat File based database management systems are probably the simplest of them all. These are sometimes called Flat models. These come in human readable text formats as well as in binary formats. 
