@@ -25,7 +25,7 @@ computer or server.A centralized database (sometimes abbreviated CDB) is a datab
 2. Performance can suffer because companies usually underestimate the demands on the database server.
 
 #Decentralized Database
-![Decentralized Databse](http://pixgood.com/network-operating-system-examples.html)
+
 A distributed database is a database in which portions of the database are stored on multiple computers within a network.A decentralized database is a collection of (structured) information, which may be logically distributed, physically distributed, or both. In this system cloning method is used which mean same shortcut data is saved at multiple places.For example Data of google,facebook etc are saved at different places may be many countries. 
 ![Decentralized Database.](http://mobitec.ie.cuhk.edu.hk/dsn/pic/dsn-ad-hoc-rss.png)
 
