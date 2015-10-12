@@ -3,7 +3,7 @@
 A centralized database holds all data on a central computer such as a mainframe
 computer or server.A centralized database (sometimes abbreviated CDB) is a database that is located, stored, and maintained in a single location. This location is most often a central computer or database system, for example a desktop or server CPU, or a mainframe computer
  which can easily understand by given figure.
-![Centralized Database](http://images.slideplayer.in.th/8/2049285/slides/slide_9.jpg)
+![Centralized Database](http://www.grupoicarus.com.mx/wp-content/uploads/2015/01/sydney-computer-networking-services.png)
 
 # Advantages of Centralized Database.
 
@@ -25,7 +25,7 @@ computer or server.A centralized database (sometimes abbreviated CDB) is a datab
 2. Performance can suffer because companies usually underestimate the demands on the database server.
 
 #Decentralized Database
-
+![Decentralized Database](http://mitechnosoft.com/images/dualedgeworks-computer-network-installation-small.jpg)
 A distributed database is a database in which portions of the database are stored on multiple computers within a network.A decentralized database is a collection of (structured) information, which may be logically distributed, physically distributed, or both. In this system cloning method is used which mean same shortcut data is saved at multiple places.For example Data of google,facebook etc are saved at different places may be many countries. 
 ![Decentralized Database.](http://mobitec.ie.cuhk.edu.hk/dsn/pic/dsn-ad-hoc-rss.png)
 
