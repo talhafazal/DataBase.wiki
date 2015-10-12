@@ -28,12 +28,19 @@ It is the collection of related data that is stored in efficient (better way to 
 There are so many database software are present in market few are below.
 
 1) Oracle.
+
 2) Microsoft SQL server.
+
 3) Teradata.
+
 4) MySQL.
+
 5) Filemaker.
+
 6) Infromix.
+
 7) Microsoft Access.
+
 # 5) Advantage and Disadvantages of Database??
 ## Advantages.
 1 Controlled Redundancy of Data.
