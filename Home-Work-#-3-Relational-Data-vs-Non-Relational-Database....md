@@ -22,6 +22,50 @@ Relational Database stores information in the term of tables/keys.
 
 6) Easier to maintain security.
 
+7) Pre-Defined Rules.
+
+8) Integrated.
+
 ##Disadvantages of Relational Database.
 
 1) Physical Storage Consumption.
+
+2) Broken Keys and Records.
+
+3) Slow extraction of meaning from data.
+
+4) Developer Budget Expertise.
+
+5) No extensions.
+
+#Non-Relational Database.
+
+First Non-Relational Database is use by Carlo Strozzi in 1998 as he was developing database.
+
+![Carlo strozzi](http://www.appuntidigitali.it/site/wp-content/uploads/carlo_strozzi.jpg)
+
+ At that time that database was only of it's kind which was without SQL interference.
+
+A Non Relational database provides a mechanism for storage and retrieval of data without table/key  relations that used in relational databases.
+
+#Advantages of Non-Relational Database.
+
+1) No Fixed Schema.
+
+2) Ability to handle big data better.
+
+3) Lesser server cost.
+
+4) Customer support.
+
+#Disadvantages of Non-Relational Database.
+
+1) No rules and restrictions.
+
+2) Not mature enough (Immature) .
+
+3) Data inconsistency.
+
+4) Replication of large databases may fail.
+
+5) No any standard language.  
