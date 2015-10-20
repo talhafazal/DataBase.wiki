@@ -1,0 +1,5 @@
+#Relational Database
+It is invented by E.F Codd in 1970 at IBM.
+
+![E.F Codd](https://upload.wikimedia.org/wikipedia/en/5/58/Edgar_F_Codd.jpg)
+A Relational Database is a collection of data items organized as a set of formally described tables from which data can be accessed or reassembled in different ways to reorganize the information among the database table.
