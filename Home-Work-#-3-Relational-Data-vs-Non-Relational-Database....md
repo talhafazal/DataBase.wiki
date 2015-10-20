@@ -6,6 +6,12 @@ It is invented by __E.F Codd__ in 1970 at IBM.
 A Relational Database is a collection of data items organized as a set of formally described tables from which data can be accessed or reassembled in different ways to reorganize the information among the database table.
 Relational Database stores information in the term of tables/keys.
 
+As shown in diagram 
+
+![Example...](http://www.informatics.indiana.edu/mhottell/i101/labs/summer05/images/table2.gif)
+
+Examples of Relational Databases IBM Business System 12,Microsoft SQL Server Express,MySQL,Oracle etc
+
 
 
 ##Advantages of Relational Database.
@@ -46,7 +52,9 @@ First Non-Relational Database is use by Carlo Strozzi in 1998 as he was developi
 
  At that time that database was only of it's kind which was without SQL interference.
 
-A Non Relational database provides a mechanism for storage and retrieval of data without table/key  relations that used in relational databases.
+A Non Relational database provides a mechanism for storage and retrieval of data without table/key  relations that used in relational databases.For Example MongoDB,Facebook,google,yahoo etc..
+
+ 
 
 #Advantages of Non-Relational Database.
 
