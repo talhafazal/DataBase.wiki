@@ -75,5 +75,4 @@ WHERE (<value 1>, ... <value n>);)
 
 4.Update - statement is used to change values that are already in a table.
 
-      (Update (table-name)
-       WHERE (condition);)
+     
