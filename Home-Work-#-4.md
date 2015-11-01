@@ -1,7 +1,7 @@
 ## Q 1 Data types used in SQL??
 The following table lists the general data types in SQL:
 
-##Data type	          ##Description
+##Data type and Description
 ###CHARACTER(n)	         
    Character string. Fixed-length n
 ###VARCHAR(n) or
