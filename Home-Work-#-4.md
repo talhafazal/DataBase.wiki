@@ -66,7 +66,7 @@ Stores year, month, day, hour, minute, and second values.
  2. INSERT - insert data into a table UPDATE - updates existing data within a table
 
 (INSERT INTO <table name>
-VALUES (<value 1>, ... <value n>);)
+WHERE (<value 1>, ... <value n>);)
 
  3. DELETE - deletes all records from a table, the space for the records remain.
 
