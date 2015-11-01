@@ -39,7 +39,8 @@ Stores year, month, day, hour, minute, and second values.
 
 ## Q 2 DDL (Data Definition Language) vs DML (Data Manipulation Language)??
 ###Data Definition Language (DDL) statements are used to define the database structure or schema.
- ###Some examples:
+###Some examples:
+
  1. CREATE - to create objects in the database
 
  2. ALTER - alters the structure of the database 
