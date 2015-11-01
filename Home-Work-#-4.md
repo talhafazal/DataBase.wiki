@@ -55,7 +55,8 @@ ALTER TABLE <table name>
  3. DROP - delete objects from the database
  
 DROP TABLE <table name>;
-Data Manipulation Language (DML) statements are used for managing data within schema objects. Some examples:
+###Data Manipulation Language (DML)
+ statements are used for managing data within schema objects. Some examples:
 
  1. SELECT - retrieve data from the a database 
  2. INSERT - insert data into a table UPDATE - updates existing data within a table
