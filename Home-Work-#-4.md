@@ -44,8 +44,9 @@ Stores year, month, day, hour, minute, and second values.
  1. CREATE - to create objects in the database
  
  CREATE TABLE <table name> 
-(<attribute name 1> <data type 1>,
-        <attribute name n> <data type n>);
+
+<attribute name 1> <data type 1>,
+        <attribute name n> <data type n>;
 
  2. ALTER - alters the structure of the database
 
