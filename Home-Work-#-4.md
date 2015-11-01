@@ -15,14 +15,18 @@ The following table lists the general data types in SQL:
    Binary string. Variable length. Maximum length n
 ###INTEGER(p)	        
      Integer numerical (no decimal). Precision p
-###SMALLINT	             Integer numerical (no decimal). Precision 5
-###INTEGER	                     Integer numerical (no decimal). Precision 10
-###BIGINT	                     Integer numerical (no decimal). Precision 19
+###SMALLINT	             
+Integer numerical (no decimal). Precision 5
+###INTEGER	                     
+Integer numerical (no decimal). Precision 10
+###BIGINT	                     
+Integer numerical (no decimal). Precision 19
 ###DECIMAL(p,s)
-	Exact numerical, precision p, scale s. Example: decimal(5,2) is a number that has 3 digits before the decimal and 
+
+Exact numerical, precision p, scale s. Example: decimal(5,2) is a number that has 3 digits before the decimal and 
 2 digits after the decimal
 ###NUMERIC(p,s)
-	Exact numerical, precision p, scale s. (Same as DECIMAL)
+Exact numerical, precision p, scale s. (Same as DECIMAL)
 ###FLOAT(p)     A floating number in base 10 exponential notation. The size argument for this type consists of a single number specifying the minimum precision
 ###REAL	Approximate numerical, mantissa precision 7
 ###FLOAT	Approximate numerical, mantissa precision 16
