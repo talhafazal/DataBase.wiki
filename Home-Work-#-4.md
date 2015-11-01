@@ -27,10 +27,9 @@ Exact numerical, precision p, scale s. Example: decimal(5,2) is a number that ha
 2 digits after the decimal
 ###NUMERIC(p,s)
 Exact numerical, precision p, scale s. (Same as DECIMAL)
-###FLOAT(p)     A floating number in base 10 exponential notation. The size argument for this type consists of a single number specifying the minimum precision
-###REAL	Approximate numerical, mantissa precision 7
-###FLOAT	Approximate numerical, mantissa precision 16
-###DOUBLE PRECISION	Approximate numerical, mantissa precision 16
+###FLOAT   
+A floating number in base 10 exponential notation. The size argument for this type consists of a single number specifying the minimum precision
+
 ###DATE	
 Stores year, month, and day values
 ###TIME
