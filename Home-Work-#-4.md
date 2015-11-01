@@ -56,16 +56,19 @@ ALTER TABLE <table name>
  
 DROP TABLE <table name>;
 Data Manipulation Language (DML) statements are used for managing data within schema objects. Some examples:
+
  1. SELECT - retrieve data from the a database 
  2. INSERT - insert data into a table UPDATE - updates existing data within a table
+
 INSERT INTO <table name>
 VALUES (<value 1>, ... <value n>);
+
  3. DELETE - deletes all records from a table, the space for the records remain.
 
-DELETE FROM <table name>
-WHERE <condition>;
+   DELETE FROM <table name>
+   WHERE <condition>;
 
 4.Update - statement is used to change values that are already in a table.
 
-       UPDATE <table name>
+      Update <table name>
        WHERE <condition>;
