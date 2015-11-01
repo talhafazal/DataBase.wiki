@@ -70,7 +70,7 @@ WHERE (<value 1>, ... <value n>);)
 
  3. DELETE - deletes all records from a table, the space for the records remain.
 
-  ( DELETE FROM <table name>
+  (DELETE FROM <table name>
    WHERE <condition>;)
 
 4.Update - statement is used to change values that are already in a table.
