@@ -1,4 +1,4 @@
-## Q 1 Data types used in SQL??
+``## Q 1 Data types used in SQL??
 The following table lists the general data types in SQL:
 
 ##Data type and Description
@@ -43,43 +43,43 @@ Stores year, month, day, hour, minute, and second values.
 
  1. CREATE - to create objects in the database
  
- (CREATE TABLE <table name> 
+' (CREATE TABLE <table name> '
 
-<attribute name 1> <data type 1>,
+'<attribute name 1> <data type 1>,'
 
-        <attribute name n> <data type n>;)
+       ' <attribute name n> <data type n>;'
 
 2.ALTER - alters the structure of the database
 
-(ALTER TABLE <table name> 
+'ALTER TABLE <table name>' 
 
- ADD CONSTRAINT <constraint name> 
+ 'ADD CONSTRAINT <constraint name> '
 
-PRIMARY KEY (attribute list);)
+'PRIMARY KEY <attribute list>;'
 
 3. DROP - delete objects from the database
  
-(DROP TABLE <table name>;)
+'DROP TABLE <table name>;'
 
 ###Data Manipulation Language (DML)
 
  statements are used for managing data within schema objects. Some examples:
 
  1. SELECT - retrieve data from the a database 
-(Select *)
-
+Select *
+or select std.roll,std.name etc etc
  2. INSERT - insert data into a table UPDATE - updates existing data within a table
 
-(INSERT INTO <table name>
-WHERE (value 1>, ... <value n);)
+'INSERT INTO <table name>
+WHERE <value 1>, ... <value n>;'
 
  3. DELETE - deletes all records from a table, the space for the records remain.
 
-(DELETE FROM (table-name)
-   WHERE (condition);)
+'DELETE FROM <table_name>
+   WHERE <condition>;'
 
 4.Update - statement is used to change values that are already in a table.
 
-(UPDATE FROM (table-name)
-   WHERE (condition);)
+'UPDATE FROM <table_name>
+   WHERE <condition>;"'
      
